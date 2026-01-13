@@ -90,9 +90,11 @@ All test cases were **executed in a simulated environment** to practice executio
 - Test Reporting
 - Testworthy Test Management Tool
 
-## Project Link
-Testworthy Project Link:  
+## Project Link  
 https://testworthy.us/Project/OverView/1881
+
+## Project File
+'Test Plan and Test Case Writing Using Testworthy.pdf'
 
 ## Author
 **Khadija Nafees** 
